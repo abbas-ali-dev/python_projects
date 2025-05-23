@@ -4,6 +4,8 @@ from typing import List
 import sqlite3
 from contextlib import contextmanager
 
+import utils.transport
+import utils.session
 # Initialize FastAPI app
 app = FastAPI()
 
